@@ -1,8 +1,6 @@
 <picture width="500">
-  <img
-    src="https://github.com/apache/airflow/blob/19ebcac2395ef9a6b6ded3a2faa29dc960c1e635/docs/apache-airflow/img/logos/wordmark_1.png?raw=true"
-    alt="Apache Airflow logo"
-  />
+  <img width="1366" height="523" alt="image" src="https://github.com/user-attachments/assets/b37b89a6-42b4-4a61-9178-90f5b5926979" />
+
 </picture>
 
 [Apache Airflow](https://airflow.apache.org/docs/apache-airflow/stable/) (or simply Airflow) is a platform to programmatically author, schedule, and monitor workflows.
